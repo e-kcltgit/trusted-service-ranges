@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:52:57Z",
+  "generated_at": "2026-12-04T05:22:50Z",
   "policy": {
     "min_prefix": 12,
     "max_growth_pct": 100,
@@ -9,13 +9,13 @@
   "categories": {
     "web": {
       "ports": "tcp/80,443",
-      "ranges": 1183,
-      "addresses": 603268
+      "ranges": 1181,
+      "addresses": 603188
     },
     "dns": {
       "ports": "udp+tcp/53",
-      "ranges": 84,
-      "addresses": 1580032
+      "ranges": 85,
+      "addresses": 1580288
     },
     "mail": {
       "ports": "tcp/25",
@@ -52,8 +52,8 @@
       "name": "google-user-fetchers",
       "type": "url",
       "status": "ok",
-      "ranges": 548,
-      "addresses": 17536,
+      "ranges": 546,
+      "addresses": 17472,
       "message": ""
     },
     {
@@ -97,7 +97,7 @@
       "name": "meta",
       "type": "url",
       "status": "ok",
-      "ranges": 236,
+      "ranges": 237,
       "addresses": 449024,
       "message": ""
     },
@@ -133,8 +133,8 @@
       "name": "openai-chatgpt-user",
       "type": "url",
       "status": "ok",
-      "ranges": 367,
-      "addresses": 71392,
+      "ranges": 366,
+      "addresses": 71376,
       "message": ""
     },
     {
@@ -187,8 +187,8 @@
       "name": "google-public-dns",
       "type": "dnstxt",
       "status": "ok",
-      "ranges": 516,
-      "addresses": 55296,
+      "ranges": 517,
+      "addresses": 55552,
       "message": ""
     },
     {
