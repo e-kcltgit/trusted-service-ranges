@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:30:38Z",
+  "generated_at": "2026-12-07T15:46:56Z",
   "policy": {
     "min_prefix": 12,
     "max_growth_pct": 100,
@@ -24,8 +24,8 @@
     },
     "grey": {
       "ports": null,
-      "ranges": 3416,
-      "addresses": 105755
+      "ranges": 3412,
+      "addresses": 105758
     }
   },
   "sources": [
@@ -286,8 +286,8 @@
       "name": "icloud-private-relay",
       "type": "url",
       "status": "ok",
-      "ranges": 41842,
-      "addresses": 105755,
+      "ranges": 41845,
+      "addresses": 105758,
       "message": ""
     }
   ]
