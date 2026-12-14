@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:05:57Z",
+  "generated_at": "2026-12-14T21:13:48Z",
   "policy": {
     "min_prefix": 12,
     "max_growth_pct": 100,
@@ -9,8 +9,8 @@
   "categories": {
     "web": {
       "ports": "tcp/80,443",
-      "ranges": 1180,
-      "addresses": 603156
+      "ranges": 1181,
+      "addresses": 603220
     },
     "dns": {
       "ports": "udp+tcp/53",
@@ -24,8 +24,8 @@
     },
     "grey": {
       "ports": null,
-      "ranges": 3412,
-      "addresses": 105758
+      "ranges": 3399,
+      "addresses": 105768
     }
   },
   "sources": [
@@ -52,8 +52,8 @@
       "name": "google-user-fetchers",
       "type": "url",
       "status": "ok",
-      "ranges": 546,
-      "addresses": 17472,
+      "ranges": 548,
+      "addresses": 17536,
       "message": ""
     },
     {
@@ -286,8 +286,8 @@
       "name": "icloud-private-relay",
       "type": "url",
       "status": "ok",
-      "ranges": 41845,
-      "addresses": 105758,
+      "ranges": 41855,
+      "addresses": 105768,
       "message": ""
     }
   ]
