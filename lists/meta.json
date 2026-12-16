@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:13:48Z",
+  "generated_at": "2026-12-16T00:33:06Z",
   "policy": {
     "min_prefix": 12,
     "max_growth_pct": 100,
@@ -14,8 +14,8 @@
     },
     "dns": {
       "ports": "udp+tcp/53",
-      "ranges": 85,
-      "addresses": 1580288
+      "ranges": 87,
+      "addresses": 1580160
     },
     "mail": {
       "ports": "tcp/25",
@@ -187,8 +187,8 @@
       "name": "google-public-dns",
       "type": "dnstxt",
       "status": "ok",
-      "ranges": 517,
-      "addresses": 55552,
+      "ranges": 518,
+      "addresses": 55424,
       "message": ""
     },
     {
