@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:39:37Z",
+  "generated_at": "2026-12-19T10:10:35Z",
   "policy": {
     "min_prefix": 12,
     "max_growth_pct": 100,
@@ -9,8 +9,8 @@
   "categories": {
     "web": {
       "ports": "tcp/80,443",
-      "ranges": 1181,
-      "addresses": 603220
+      "ranges": 1182,
+      "addresses": 603476
     },
     "dns": {
       "ports": "udp+tcp/53",
@@ -106,8 +106,8 @@
       "name": "linkedin",
       "type": "url",
       "status": "ok",
-      "ranges": 23,
-      "addresses": 5888,
+      "ranges": 24,
+      "addresses": 6144,
       "message": ""
     },
     {
